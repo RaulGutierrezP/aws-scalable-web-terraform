@@ -125,6 +125,7 @@ El proyecto incluye scripts para facilitar la gestión de la infraestructura:
 
 ```bash
 ./scripts/deploy.sh
+```
 
 ---
 
