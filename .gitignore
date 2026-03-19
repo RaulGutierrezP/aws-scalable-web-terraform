@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Variables sensibles
+*.tfvars
+*.tfvars.json
+
+# AWS
+credentials
+.env
+
+# Node
+node_modules/
+
+# Logs
+*.log
